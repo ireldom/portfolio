@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="158" height="44" viewBox="0 0 158 44">
+  <rect x=".5" y=".5" width="157" height="43" rx="6" fill="white" stroke="#858585"/>
+  <text x="16" y="27" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#171717">View Résumé</text>
+  <path d="M128 28l12-12m-11 0h11v11" fill="none" stroke="#171717" stroke-width="1.6"/>
+</svg>
